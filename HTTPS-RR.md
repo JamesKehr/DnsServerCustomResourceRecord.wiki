@@ -1,0 +1,1 @@
+The HTTPS resource record (RR) is part of RFC 9460, which defines DNS Service Bindings (svcb).
