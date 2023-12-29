@@ -17,6 +17,8 @@
 
 [SvcPriority](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcPriority)
 
+[TargetName](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/TargetName)
+
 [SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
 
 - [mandatory](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
