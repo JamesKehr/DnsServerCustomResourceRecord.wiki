@@ -14,7 +14,7 @@
 <p>
 
 [About](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
-
+[SvcPriority](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcPriority)
 [SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
 
 - [mandatory](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
