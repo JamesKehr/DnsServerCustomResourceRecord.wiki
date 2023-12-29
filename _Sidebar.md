@@ -28,5 +28,9 @@
 - [ipv4hint (4)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
 - [ipv6hint (6)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
 
+[DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
+
+- [Add‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
+
 </p>
 </details>
