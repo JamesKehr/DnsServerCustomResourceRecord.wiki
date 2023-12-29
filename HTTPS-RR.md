@@ -1,4 +1,4 @@
-The HTTPS resource record (RR) is part of RFC 9460. This RR type has two modes, each with a distinct purpose.
+The HTTPS resource record (RR) is defined in RFC 9460. This RR type has two modes, each with a distinct purpose.
 
 ## AliasMode
 
