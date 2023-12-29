@@ -1,6 +1,6 @@
 | Detail | Value |
 | -- | -- |
-| SvcParamKey | 1 |
+| SvcParamKey | 2 |
 | Name | no-default-alpn |
 | RFC | https://www.rfc-editor.org/rfc/rfc9460.html#name-alpn-and-no-default-alpn |
 
