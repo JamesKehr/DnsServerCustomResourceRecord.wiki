@@ -21,12 +21,12 @@
 
 [SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
 
-- [mandatory](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
-- [alpn](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/alpn)
-- [no-default-alpn](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn)
-- [port](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port)
-- [ipv4hint](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
-- [ipv6hint](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
+- [mandatory (0)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
+- [alpn (1)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/alpn)
+- [no-default-alpn (2)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn)
+- [port (3)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port)
+- [ipv4hint (4)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
+- [ipv6hint (6)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
 
 </p>
 </details>
