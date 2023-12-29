@@ -11,3 +11,4 @@
 <p>
 
 [About](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
+[SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
