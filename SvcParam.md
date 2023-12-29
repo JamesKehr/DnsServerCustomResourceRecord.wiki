@@ -8,13 +8,13 @@ Table of IANA SvcParamKeys (retrieved 29 Dec 2023):
 
 | Number | Name | Meaning | Supported | Change Controller | Reference |
 | -- | -- | -- | -- | -- | -- |
-| 0 | mandatory | Mandatory keys in this RR | ✅ | IETF | [RFC9460, Section 8](https://www.iana.org/go/rfc9460) |
-| 1 | alpn | Additional supported protocols | ✅ | IETF | [RFC9460, Section 7.1](https://www.iana.org/go/rfc9460) |
-| 2 | no-default-alpn | No support for default protocol | ✅ | IETF | [RFC9460, Section 7.1](https://www.iana.org/go/rfc9460) |
-| 3 | port | Port for alternative endpoint | ✅ | IETF | [RFC9460, Section 7.2](https://www.iana.org/go/rfc9460) |
-| 4 | ipv4hint | IPv4 address hints | ✅ | IETF | [RFC9460, Section 7.3](https://www.iana.org/go/rfc9460) |
+| 0 | [mandatory](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory) | Mandatory keys in this RR | ✅ | IETF | [RFC9460, Section 8](https://www.iana.org/go/rfc9460) |
+| 1 | [alpn](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/alpn) | Additional supported protocols | ✅ | IETF | [RFC9460, Section 7.1](https://www.iana.org/go/rfc9460) |
+| 2 | [no-default-alpn](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn) | No support for default protocol | ✅ | IETF | [RFC9460, Section 7.1](https://www.iana.org/go/rfc9460) |
+| 3 | [port](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port) | Port for alternative endpoint | ✅ | IETF | [RFC9460, Section 7.2](https://www.iana.org/go/rfc9460) |
+| 4 | [ipv4hint](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint) | IPv4 address hints | ✅ | IETF | [RFC9460, Section 7.3](https://www.iana.org/go/rfc9460) |
 | 5 | ech | RESERVED (held for Encrypted ClientHello) | :x: | IETF | [RFC9460](https://www.iana.org/go/rfc9460) |
-| 6 | ipv6hint | IPv6 address hints | ✅ | IETF | [RFC9460, Section 7.3](https://www.iana.org/go/rfc9460) |
+| 6 | [ipv6hint](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint) | IPv6 address hints | ✅ | IETF | [RFC9460, Section 7.3](https://www.iana.org/go/rfc9460) |
 | 7 | dohpath | DNS over HTTPS path template | :notebook: | IETF | [RFC9461](https://www.iana.org/go/rfc9461) |
 | 8 | ohttp | Denotes that a service operates an Oblivious HTTP target | :x: | IETF | [RFC-ietf-ohai-svcb-config-07, Section 4](https://www.iana.org/go/draft-ietf-ohai-svcb-config-07) |
 | 9-65279 | Unassigned |   |   |   |   |
