@@ -22,7 +22,10 @@
   - [no-default-alpn (2)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn)
   - [port (3)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port)
   - [ipv4hint (4)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
+  - [ech (5)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ech-(5))
   - [ipv6hint (6)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
+  - [dohpath (7)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/dohpath-(7))
+  - [ohttp (8)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ohttp-(8))
 
 - [DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
 
