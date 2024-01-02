@@ -2,9 +2,8 @@
 <summary>About</summary>
 <p>
 
-[Home](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki)
-
-[HTTPS (65)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
+- [Home](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki)
+- [HTTPS (65)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
 
 </p>
 </details>
@@ -13,24 +12,23 @@
 <summary>HTTPS (65)</summary>
 <p>
 
-[About](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
+- [About](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/HTTPS-RR)
+- [Parsing](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Parsing-HTTPS-records)
+- [SvcPriority](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcPriority)
+- [TargetName](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/TargetName)
+- [SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
+  - [mandatory (0)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
+  - [alpn (1)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/alpn)
+  - [no-default-alpn (2)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn)
+  - [port (3)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port)
+  - [ipv4hint (4)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
+  - [ipv6hint (6)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
 
-[SvcPriority](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcPriority)
+- [DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
 
-[TargetName](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/TargetName)
+  - [Add‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
+  - [Get‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Get%E2%80%90DnsServerCustomResourceRecordHttps)
 
-[SvcParam](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/SvcParam)
-
-- [mandatory (0)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/mandatory)
-- [alpn (1)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/alpn)
-- [no-default-alpn (2)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/no-default-alpn)
-- [port (3)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/port)
-- [ipv4hint (4)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv4hint)
-- [ipv6hint (6)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ipv6hint)
-
-[DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
-
-- [Add‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
 
 </p>
 </details>
