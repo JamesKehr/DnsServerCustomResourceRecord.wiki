@@ -16,6 +16,7 @@ Get-DnsServerCustomResourceRecordHttps [-ZoneName] <String> [-Name <String>]
 
 ### Example 1: Get all HTTPS records in a zone.
 
+Command:
 ```powershell
 Get-DnsServerCustomResourceRecordHttps -ZoneName "contoso.com"
 ```
@@ -40,6 +41,7 @@ Both ServiceMode and AliasMode records are returned.
 
 ### Example 1: Get a sigle HTTPS record by name.
 
+Command:
 ```powershell
 Get-DnsServerCustomResourceRecordHttps -ZoneName "contoso.com" -Name "svc"
 ```
@@ -55,3 +57,37 @@ SvcParam    : mandatory=alpn,port,ipv4hint,ipv6hint alpn="h2,h3" no-default-alpn
 ```
 
 Retrieves svc.contoso.com from the DNS server.
+
+
+## PARAMETERS
+
+###  -Name
+Specifies the name of a DNS server resource record object.
+
+```yaml
+Type: String
+Parameter Sets: 
+Aliases:
+
+Required: True
+Position: 2
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -ZoneName
+
+Specifies the name of a DNS zone.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: True
+Position: 1
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
