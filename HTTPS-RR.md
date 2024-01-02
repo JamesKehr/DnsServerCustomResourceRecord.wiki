@@ -1,5 +1,15 @@
 The HTTPS resource record (RR) is defined in RFC 9460. This RR type has two modes, each with a distinct purpose.
 
+## ServiceMode
+
+The HTTPS RR in ServiceMode uses Service Parameters (SvcParam) to define the services offered. This is the figurative [Swiss Army knife](https://www.yourdictionary.com/swiss-army-knife) of DNS record types.
+
+The initial SvcParams are: mandatory, alpn, no-default-alpn, port, ipv4hint, and ipv6hint. Details can be found in the SvcParam section of the wiki.
+
+Additional SvcParams are already defined or in draft stages. The dohpath, for example, is defined in RFC 9462. Two additional SvcParams, ech and ohttp, are in draft. There is room to add up to 65279 SvcParams. The official list is maintained by IANA.
+
+https://www.iana.org/assignments/dns-svcb/dns-svcb.xhtml
+
 ## AliasMode
 
 The HTTPS RR in AliasMode creates a safe way to redirect services. AliasMode can be used at the domain apex (i.e. contoso.com) to provide an alternate service location for web services. 
@@ -20,13 +30,5 @@ The HTTPS RR AliasMode is designed to resolve the redirtection issue at the doma
 
 AliasMode HTTPS records are not limited to the domain apex. An AliasMode HTTPS RR can be used to redirect www.example.com to svc.example.com. This can be in addition to using AliasMode to redirect HTTPS services at the apex, example.com, to svc.example.com. This way a client entering example.com or www.example.com into a browser will be redirected to svc.example.com.
 
-## ServiceMode
 
-The HTTPS RR in ServiceMode uses Service Parameters (SvcParam) to define the services offered. This is the figurative [Swiss Army knife](https://www.yourdictionary.com/swiss-army-knife) of DNS record types.
-
-The initial SvcParams are: mandatory, alpn, no-default-alpn, port, ipv4hint, and ipv6hint. Details can be found in the SvcParam section of the wiki.
-
-Additional SvcParams are already defined or in draft stages. The dohpath, for example, is defined in RFC 9462. Two additional SvcParams, ech and ohttp, are in draft. There is room to add up to 65279 SvcParams. The official list is maintained by IANA.
-
-https://www.iana.org/assignments/dns-svcb/dns-svcb.xhtml
 
