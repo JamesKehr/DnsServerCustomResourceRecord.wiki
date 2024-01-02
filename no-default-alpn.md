@@ -3,7 +3,7 @@
 | SvcParamKey | 2 |
 | Name | no-default-alpn |
 | Supported | ✅ |
-| RFC | https://www.rfc-editor.org/rfc/rfc9460.html#name-alpn-and-no-default-alpn |
+| RFC | [RFC 9460](https://www.rfc-editor.org/rfc/rfc9460.html#name-alpn-and-no-default-alpn) |
 
 no-default-alpn simply means the site or service does not have an ALPN preference. 
 
