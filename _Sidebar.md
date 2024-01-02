@@ -27,10 +27,10 @@
   - [dohpath (7)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/dohpath-(7))
   - [ohttp (8)](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/ohttp-(8))
 
-- [DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
+[DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/DnsServerCustomResourceRecordHttps)
 
-  - [Add‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
-  - [Get‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Get%E2%80%90DnsServerCustomResourceRecordHttps)
+- [Add‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
+- [Get‐DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Get%E2%80%90DnsServerCustomResourceRecordHttps)
 
 
 </p>
