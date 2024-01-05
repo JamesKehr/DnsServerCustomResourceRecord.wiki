@@ -2,6 +2,6 @@ The DnsServerCustomResourceRecordHttps-based cmdlets can add, get, and set HTTPS
 
 [Add-DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Add%E2%80%90DnsServerCustomResourceRecordHttps)
 
-[Get-DnsServerCustomResourceRecordHttps]()
+[Get-DnsServerCustomResourceRecordHttps](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Get%E2%80%90DnsServerCustomResourceRecordHttps)
 
 Set-DnsServerCustomResourceRecordHttps (future)
