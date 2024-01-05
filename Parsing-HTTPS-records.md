@@ -2,7 +2,7 @@ There are many ways to view the contents of an HTTPS resource record: Get-DnsSer
 
 # Get-DnsServerCustomResourceRecordHttps
 
-This cmdlet is part of [DnsServerCustomResourceRecord](https://github.com/JamesKehr/DnsServerCustomResourceRecord). See the wiki for details on how to use it.
+This cmdlet is part of [DnsServerCustomResourceRecord](https://github.com/JamesKehr/DnsServerCustomResourceRecord). See the [wiki page](https://github.com/JamesKehr/DnsServerCustomResourceRecord/wiki/Get%E2%80%90DnsServerCustomResourceRecordHttps) for details on how to use it.
 
 # dig
 
