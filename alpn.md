@@ -5,7 +5,7 @@
 | Supported | ✅ |
 | RFC | [RFC 9460](https://www.rfc-editor.org/rfc/rfc9460.html#name-alpn-and-no-default-alpn) |
 
-Application-Layer Protocol Negotiation (ALPN) define a list of supported HTTPS/TLS-based services. The list of supported alpn identifiers is maintained by IANA.
+The Application-Layer Protocol Negotiation (alpn) defines a list of supported HTTPS/TLS-based services. The list of supported alpn identifiers is maintained by IANA.
 
 https://www.iana.org/assignments/tls-extensiontype-values/tls-extensiontype-values.xhtml#alpn-protocol-ids
 
