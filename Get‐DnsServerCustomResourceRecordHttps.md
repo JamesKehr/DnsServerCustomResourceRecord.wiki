@@ -2,7 +2,7 @@
 # Get-DnsServerResourceRecordHttps
 
 ## SYNOPSIS
-Retrieves an HTTPS (type 65) resource record to a specified Windows DNS server zone.
+Retrieves an HTTPS (type 65) resource record from a specified Windows DNS server zone.
 
 ## SYNTAX
 
